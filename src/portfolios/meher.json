@@ -1,0 +1,530 @@
+{
+  "meta": {
+    "id": "meher",
+    "version": 1,
+    "language": "en",
+    "lastUpdated": ""
+  },
+  "profile": {
+    "name": "Meher Divya Sunku",
+    "professionalTitle": "Software Engineering Leader",
+    "location": "Bengaluru, India",
+    "profileImage": "/portfolio-assets/meher/profile.png",
+    "email": "",
+    "socialLinks": [
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "url": "",
+        "icon": "linkedin"
+      },
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "",
+        "icon": "github"
+      }
+    ]
+  },
+  "presentation": {
+    "navigation": {
+      "brandLabel": "Meher",
+      "items": [
+        {
+          "label": "About",
+          "target": "about"
+        },
+        {
+          "label": "Work",
+          "target": "projects"
+        },
+        {
+          "label": "Experience",
+          "target": "experience"
+        },
+        {
+          "label": "Contact",
+          "target": "contact"
+        }
+      ],
+      "showThemeToggle": true
+    },
+    "hero": {
+      "eyebrow": "SOFTWARE ENGINEERING LEADER",
+      "headline": "Building intelligent solutions. Enabling teams. Delivering impact.",
+      "description": "I bring together application engineering, technical leadership and AI-enabled development to solve problems and deliver dependable software.",
+      "showProfileImage": true,
+      "primaryAction": {
+        "label": "Explore my work",
+        "target": "projects"
+      },
+      "secondaryAction": {
+        "label": "Get in touch",
+        "target": "contact"
+      },
+      "showSocialLinks": true,
+      "availabilityLabel": ""
+    },
+    "about": {
+      "sectionTitle": "About",
+      "heading": "Engineering across the product lifecycle",
+      "description": "I am a software engineering professional with 11 years of experience across web, mobile and backend application development. My work spans application architecture, modernization, delivery automation, quality engineering and technical leadership.",
+      "highlights": [
+        "11 years of software engineering experience",
+        "Experience across web, mobile and backend development",
+        "Technical and delivery leadership",
+        "AI-enabled engineering workflows"
+      ]
+    },
+    "capabilities": {
+      "sectionTitle": "Capabilities",
+      "heading": "Engineering beyond technology boundaries",
+      "description": "Combining product thinking, engineering depth and delivery ownership to build and evolve software."
+    },
+    "experience": {
+      "sectionTitle": "Experience",
+      "heading": "Where I've made an impact",
+      "description": "A journey across application engineering, modernization and technical leadership."
+    },
+    "projects": {
+      "sectionTitle": "Selected work",
+      "heading": "Engineering in practice",
+      "description": "Selected initiatives spanning mobile platforms, AI-enabled workflows and delivery automation."
+    },
+    "caseStudies": {
+      "sectionTitle": "Case studies",
+      "heading": "The thinking behind the work",
+      "description": "A closer look at challenges, engineering decisions and implementation."
+    },
+    "education": {
+      "sectionTitle": "Education",
+      "heading": "Academic background"
+    },
+    "certifications": {
+      "sectionTitle": "Certifications",
+      "heading": "Continuous learning"
+    },
+    "engineeringPhilosophy": {
+      "sectionTitle": "Engineering philosophy",
+      "heading": "Good engineering is about outcomes",
+      "principles": [
+        {
+          "title": "Start with the problem",
+          "description": "Understand the user and business problem before choosing a technical solution."
+        },
+        {
+          "title": "Build for change",
+          "description": "Prefer clear foundations and maintainable patterns that help products and teams evolve."
+        },
+        {
+          "title": "Use AI thoughtfully",
+          "description": "Apply AI to accelerate engineering work while keeping sound technical judgment and quality practices central."
+        },
+        {
+          "title": "Deliver together",
+          "description": "Create alignment across engineering, product, design and platform teams to move work into production."
+        }
+      ]
+    },
+    "contact": {
+      "sectionTitle": "Contact",
+      "heading": "Have a problem worth solving?",
+      "description": "I'm open to conversations about engineering leadership, meaningful product challenges and collaboration.",
+      "ctaLabel": "Start a conversation"
+    }
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "enabled": true
+    },
+    {
+      "id": "about",
+      "enabled": true
+    },
+    {
+      "id": "capabilities",
+      "enabled": true
+    },
+    {
+      "id": "projects",
+      "enabled": true
+    },
+    {
+      "id": "caseStudies",
+      "enabled": true
+    },
+    {
+      "id": "experience",
+      "enabled": true
+    },
+    {
+      "id": "engineeringPhilosophy",
+      "enabled": true
+    },
+    {
+      "id": "education",
+      "enabled": true
+    },
+    {
+      "id": "certifications",
+      "enabled": false
+    },
+    {
+      "id": "contact",
+      "enabled": true
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "full-stack-engineering",
+      "title": "Full-Stack Engineering",
+      "description": "Building application experiences across web, mobile and backend services.",
+      "skills": [
+        "React",
+        "React Native",
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "Ionic",
+        "Capacitor",
+        ".NET",
+        "Java",
+        "REST APIs"
+      ]
+    },
+    {
+      "id": "architecture-modernization",
+      "title": "Application Architecture & Modernization",
+      "description": "Establishing application foundations, technical designs and modernization approaches.",
+      "skills": [
+        "Application Architecture",
+        "React Native",
+        "Expo",
+        "Nx Monorepo",
+        "Technical Design",
+        "Application Modernization"
+      ]
+    },
+    {
+      "id": "ai-engineering",
+      "title": "AI-Enabled Engineering",
+      "description": "Applying AI-assisted workflows to support engineering productivity and delivery.",
+      "skills": [
+        "Claude Code",
+        "Kiro",
+        "Claude Skills",
+        "MCP Integrations",
+        "AI-Assisted Development",
+        "AI-Assisted Test Automation"
+      ]
+    },
+    {
+      "id": "devops-delivery",
+      "title": "DevOps & Delivery Engineering",
+      "description": "Building and improving automated application build and delivery workflows.",
+      "skills": [
+        "GitHub Actions",
+        "Azure DevOps",
+        "CI/CD",
+        "Android Builds",
+        "iOS Builds",
+        "Release Automation"
+      ]
+    },
+    {
+      "id": "quality-engineering",
+      "title": "Quality Engineering & Automation",
+      "description": "Supporting software quality through testing practices and automation.",
+      "skills": [
+        "WebdriverIO",
+        "Appium",
+        "UI Automation",
+        "Jest",
+        "Code Reviews",
+        "Testing Strategies"
+      ]
+    },
+    {
+      "id": "technical-leadership",
+      "title": "Technical & Delivery Leadership",
+      "description": "Guiding engineering teams through technical decisions, implementation and delivery.",
+      "skills": [
+        "Technical Leadership",
+        "Team Mentoring",
+        "Engineering Standards",
+        "Technical Direction",
+        "Cross-Functional Collaboration",
+        "Delivery Ownership"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "symplr-senior",
+      "company": "symplr",
+      "role": "Senior Software Engineer",
+      "employmentType": "Full-time",
+      "location": "Bengaluru, India",
+      "startDate": "2022-03",
+      "endDate": null,
+      "isCurrent": true,
+      "summary": "Technical leadership across unified mobile application development and AI-enabled engineering workflows.",
+      "responsibilities": [
+        "Architected and led the development of a unified React Native mobile application consolidating separate mobile experiences.",
+        "Established the application foundation, repository structure and technical design.",
+        "Led implementation and delivery from initial setup through production release and app store submission.",
+        "Developed AI-assisted engineering workflows using Claude Code, Kiro, custom Claude Skills and MCP integrations.",
+        "Created reusable Claude Skills for code review, pull request impact analysis and Angular-to-React Native migration.",
+        "Designed GitHub Actions CI/CD workflows for mobile builds, testing, quality checks and deployment.",
+        "Established coding standards, architecture patterns and code review practices.",
+        "Mentored engineers and collaborated with backend, platform, product and UX teams."
+      ],
+      "technologies": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Nx",
+        "GitHub Actions",
+        "Claude Code",
+        "Kiro",
+        "MCP"
+      ]
+    },
+    {
+      "id": "symplr-software",
+      "company": "symplr",
+      "role": "Software Engineer",
+      "employmentType": "Full-time",
+      "location": "Bengaluru, India",
+      "startDate": "2020-01",
+      "endDate": "2022-02",
+      "isCurrent": false,
+      "responsibilities": [
+        "Developed web applications using Angular.",
+        "Built cross-platform mobile applications using Ionic and Cordova.",
+        "Contributed to end-to-end application testing and automation.",
+        "Collaborated with product and engineering teams to deliver application features."
+      ],
+      "technologies": [
+        "Angular",
+        "Ionic",
+        "Cordova",
+        "TypeScript",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "sunquest-software",
+      "company": "Sunquest Information Systems",
+      "role": "Software Engineer",
+      "employmentType": "Full-time",
+      "startDate": "2017-04",
+      "endDate": "2020-01",
+      "isCurrent": false,
+      "responsibilities": [
+        "Developed web application features using Angular and AngularJS.",
+        "Contributed to migration of internal UI framework capabilities from AngularJS to Angular.",
+        "Worked on end-to-end test automation.",
+        "Explored Xamarin and Polymer through proof-of-concept development.",
+        "Collaborated with cross-functional teams on application development."
+      ],
+      "technologies": [
+        "Angular",
+        "AngularJS",
+        "JavaScript",
+        "TypeScript",
+        "Xamarin",
+        "Polymer"
+      ]
+    },
+    {
+      "id": "sunquest-associate",
+      "company": "Sunquest Information Systems",
+      "role": "Associate Software Engineer",
+      "employmentType": "Full-time",
+      "startDate": "2016-02",
+      "endDate": "2017-03",
+      "isCurrent": false,
+      "responsibilities": [
+        "Developed reusable UI components using Angular.",
+        "Integrated dynamic API-driven data into application interfaces."
+      ],
+      "technologies": [
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "REST APIs"
+      ]
+    },
+    {
+      "id": "sunquest-intern",
+      "company": "Sunquest Information Systems",
+      "role": "Software Engineering Intern",
+      "employmentType": "Internship",
+      "startDate": "2015-12",
+      "endDate": "2016-01",
+      "isCurrent": false,
+      "responsibilities": [
+        "Developed a reusable patient demographics banner.",
+        "Worked on responsive UI implementation and accessibility.",
+        "Contributed to unit testing."
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Angular"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "unified-mobile",
+      "title": "Unified Mobile Application",
+      "summary": "Consolidating separate mobile experiences into a unified React Native application.",
+      "description": "Established the application foundation and led the technical implementation of a unified mobile experience using React Native and Expo.",
+      "role": "Technical Lead",
+      "technologies": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Nx",
+        "GitHub Actions"
+      ],
+      "featured": true,
+      "featuredImage": "/portfolio-assets/meher/unified-mobile.png",
+      "links": []
+    },
+    {
+      "id": "ai-engineering-workflows",
+      "title": "AI-Enabled Engineering Workflows",
+      "summary": "Reusable AI-assisted workflows for code reviews, pull request analysis and application migration.",
+      "description": "Created custom Claude Skills to support engineering workflows, including Angular-to-React Native migration, code review and pull request impact analysis.",
+      "role": "AI Engineering Workflow Designer",
+      "technologies": [
+        "Claude Code",
+        "Claude Skills",
+        "Kiro",
+        "Figma MCP",
+        "Azure DevOps MCP"
+      ],
+      "featured": true,
+      "featuredImage": "/portfolio-assets/meher/ai-workflows.png",
+      "links": []
+    },
+    {
+      "id": "mobile-cicd",
+      "title": "Mobile CI/CD Automation",
+      "summary": "Automated mobile application build, testing and deployment workflows.",
+      "description": "Designed GitHub Actions workflows to support mobile application delivery across Android and iOS.",
+      "role": "CI/CD Design and Implementation",
+      "technologies": [
+        "GitHub Actions",
+        "Android",
+        "iOS",
+        "CI/CD"
+      ],
+      "featured": true,
+      "featuredImage": "/portfolio-assets/meher/mobile-cicd.png",
+      "links": []
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "unified-mobile-case-study",
+      "title": "Building a Unified Mobile Experience",
+      "summary": "Establishing a shared React Native application foundation and consolidating multiple mobile experiences.",
+      "role": "Technical Lead",
+      "duration": "",
+      "featuredImage": "/portfolio-assets/meher/unified-mobile-case-study.png",
+      "problem": "Separate mobile application experiences needed to be consolidated into a unified mobile application.",
+      "context": "The initiative involved establishing a new application foundation and coordinating implementation across mobile, backend, platform, product and UX teams.",
+      "approach": [
+        "Reviewed existing application structures and functionality.",
+        "Defined the React Native application organization and technical foundation.",
+        "Established shared application patterns and navigation foundations.",
+        "Coordinated with DevOps to establish repository and delivery workflows.",
+        "Led implementation and collaborated with cross-functional teams."
+      ],
+      "technicalDecisions": [
+        "React Native and Expo as the mobile application foundation.",
+        "Nx monorepo organization for shared and portfolio-specific application code.",
+        "Reusable application structure and engineering conventions."
+      ],
+      "implementation": [
+        "Established the repository and application structure.",
+        "Created the initial navigation and application foundation.",
+        "Led feature implementation and engineering reviews.",
+        "Established CI/CD workflows.",
+        "Supported app store submission and production release."
+      ],
+      "outcomes": [
+        "Delivered a unified mobile application.",
+        "Established a reusable application foundation and consistent engineering practices."
+      ],
+      "technologies": [
+        "React Native",
+        "Expo",
+        "Nx",
+        "TypeScript",
+        "GitHub Actions"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ai-migration-case-study",
+      "title": "AI-Assisted Angular to React Native Migration",
+      "summary": "Creating a reusable AI-assisted workflow to support mobile application migration.",
+      "role": "AI Workflow Designer",
+      "duration": "",
+      "featuredImage": "/portfolio-assets/meher/ai-migration-case-study.png",
+      "problem": "Migrating existing application functionality required understanding established UI patterns, project conventions and design tokens.",
+      "context": "The workflow was created to help the engineering team accelerate React Native migration while maintaining consistency with the target application.",
+      "approach": [
+        "Created a custom Claude Skill for migration assistance.",
+        "Used project instructions and CLAUDE.md to provide implementation context.",
+        "Defined mappings for the correct application color tokens.",
+        "Connected the workflow with Figma MCP and Azure DevOps MCP."
+      ],
+      "technicalDecisions": [
+        "Use reusable Claude Skills rather than relying only on one-off prompts.",
+        "Use project-specific instructions to guide generated code.",
+        "Integrate relevant development context through MCP."
+      ],
+      "implementation": [
+        "Created a workflow to analyze existing Angular and Ionic source code.",
+        "Mapped existing functionality and UI patterns to React Native implementation.",
+        "Used the skill to assist in generating React Native code."
+      ],
+      "outcomes": [
+        "Created a reusable migration workflow for the engineering team.",
+        "Helped accelerate React Native migration activities."
+      ],
+      "technologies": [
+        "Claude Code",
+        "Claude Skills",
+        "React Native",
+        "Figma MCP",
+        "Azure DevOps MCP"
+      ],
+      "featured": true
+    }
+  ],
+  "education": [
+    {
+      "id": "btech",
+      "institution": "Kuppam Engineering College",
+      "qualification": "Bachelor of Technology",
+      "fieldOfStudy": "",
+      "startDate": "2011",
+      "endDate": "2015"
+    }
+  ],
+  "certifications": [],
+  "contact": {
+    "availability": "",
+    "ctaLabel": "Start a conversation"
+  }
+}
