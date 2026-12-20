@@ -12,6 +12,11 @@ export type PortfolioSectionId =
 
 export type ThemeMode = "light" | "dark";
 
+export interface PortfolioTheme {
+  defaultMode: ThemeMode;
+  accent: string;
+}
+
 export interface PortfolioLink {
   id: string;
   label: string;
@@ -69,6 +74,7 @@ export interface HeroPresentation {
 }
 
 export interface PortfolioPresentation {
+  theme: PortfolioTheme;
   navigation: NavigationPresentation;
   hero: HeroPresentation;
   about: SectionPresentation & {

@@ -1,5 +1,17 @@
 import meherPortfolio from "../portfolios/meher.json";
-import type { Portfolio, PortfolioSectionId } from "../schemas/portfolio.types";
+import type {
+  Portfolio,
+  PortfolioSectionId,
+  ThemeMode,
+} from "../schemas/portfolio.types";
+
+function asThemeMode(mode: string): ThemeMode {
+  if (mode !== "light" && mode !== "dark") {
+    throw new Error(`Unsupported theme mode: ${mode}`);
+  }
+
+  return mode;
+}
 
 function asSectionId(id: string): PortfolioSectionId {
   const supportedIds: readonly PortfolioSectionId[] = [
@@ -24,6 +36,15 @@ function asSectionId(id: string): PortfolioSectionId {
 
 export const activePortfolio = {
   ...meherPortfolio,
+  presentation: {
+    ...meherPortfolio.presentation,
+    theme: {
+      ...meherPortfolio.presentation.theme,
+      defaultMode: asThemeMode(
+        meherPortfolio.presentation.theme.defaultMode,
+      ),
+    },
+  },
   sections: meherPortfolio.sections.map((section) => ({
     ...section,
     id: asSectionId(section.id),
