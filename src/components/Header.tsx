@@ -4,6 +4,7 @@ import type {
   Portfolio,
   PortfolioSectionId,
 } from "../schemas/portfolio.types";
+import { isPortfolioSectionId } from "../schemas/portfolio.types";
 import { useTheme } from "../theme/useTheme";
 
 interface HeaderProps {
@@ -19,18 +20,26 @@ export function Header({ portfolio }: HeaderProps) {
       .map((section) => section.id),
   );
   const navigationItems = portfolio.presentation.navigation.items.filter(
-    (item) => enabledSectionIds.has(item.target as PortfolioSectionId),
+    (item) =>
+      isPortfolioSectionId(item.target) && enabledSectionIds.has(item.target),
   );
+  const brandTarget = portfolio.sections.find((section) => section.enabled)?.id;
 
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--background)_88%,transparent)] backdrop-blur-xl">
       <div className="mx-auto flex min-h-18 max-w-7xl items-center justify-between px-5 sm:px-8">
-        <a
-          href="#hero"
-          className="text-base font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4"
-        >
-          {portfolio.presentation.navigation.brandLabel}
-        </a>
+        {brandTarget ? (
+          <a
+            href={`#${brandTarget}`}
+            className="text-base font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4"
+          >
+            {portfolio.presentation.navigation.brandLabel}
+          </a>
+        ) : (
+          <span className="text-base font-bold tracking-tight">
+            {portfolio.presentation.navigation.brandLabel}
+          </span>
+        )}
 
         <div className="flex items-center gap-2">
           <nav

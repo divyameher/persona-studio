@@ -4,6 +4,7 @@ import type {
   PortfolioSectionId,
   ThemeMode,
 } from "../schemas/portfolio.types";
+import { isPortfolioSectionId } from "../schemas/portfolio.types";
 
 function asThemeMode(mode: string): ThemeMode {
   if (mode !== "light" && mode !== "dark") {
@@ -14,20 +15,7 @@ function asThemeMode(mode: string): ThemeMode {
 }
 
 function asSectionId(id: string): PortfolioSectionId {
-  const supportedIds: readonly PortfolioSectionId[] = [
-    "hero",
-    "about",
-    "capabilities",
-    "experience",
-    "projects",
-    "caseStudies",
-    "education",
-    "certifications",
-    "engineeringPhilosophy",
-    "contact",
-  ];
-
-  if (!supportedIds.includes(id as PortfolioSectionId)) {
+  if (!isPortfolioSectionId(id)) {
     throw new Error(`Unsupported portfolio section ID: ${id}`);
   }
 

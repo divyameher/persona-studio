@@ -1,14 +1,21 @@
-export type PortfolioSectionId =
-  | "hero"
-  | "about"
-  | "capabilities"
-  | "experience"
-  | "projects"
-  | "caseStudies"
-  | "education"
-  | "certifications"
-  | "engineeringPhilosophy"
-  | "contact";
+export const PORTFOLIO_SECTION_IDS = [
+  "hero",
+  "about",
+  "capabilities",
+  "experience",
+  "projects",
+  "caseStudies",
+  "education",
+  "certifications",
+  "engineeringPhilosophy",
+  "contact",
+] as const;
+
+export type PortfolioSectionId = (typeof PORTFOLIO_SECTION_IDS)[number];
+
+export function isPortfolioSectionId(id: string): id is PortfolioSectionId {
+  return PORTFOLIO_SECTION_IDS.some((sectionId) => sectionId === id);
+}
 
 export type ThemeMode = "light" | "dark";
 
