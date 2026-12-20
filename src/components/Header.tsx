@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Menu, Moon, Sun, X } from "lucide-react";
 import { getRenderableSections } from "../app/portfolioSections";
 import type {
@@ -14,6 +14,7 @@ interface HeaderProps {
 
 export function Header({ portfolio }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const { theme, toggleTheme } = useTheme();
   const renderableSections = getRenderableSections(portfolio);
   const enabledSectionIds = new Set<PortfolioSectionId>(
@@ -24,6 +25,22 @@ export function Header({ portfolio }: HeaderProps) {
       isPortfolioSectionId(item.target) && enabledSectionIds.has(item.target),
   );
   const brandTarget = renderableSections[0]?.id;
+
+  useEffect(() => {
+    if (!menuOpen) {
+      return;
+    }
+
+    function handleEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    }
+
+    window.addEventListener("keydown", handleEscape);
+    return () => window.removeEventListener("keydown", handleEscape);
+  }, [menuOpen]);
 
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--background)_88%,transparent)] backdrop-blur-xl">
@@ -44,7 +61,7 @@ export function Header({ portfolio }: HeaderProps) {
         <div className="flex items-center gap-2">
           <nav
             aria-label="Primary navigation"
-            className="hidden items-center gap-6 md:flex"
+            className="hidden items-center gap-6 lg:flex"
           >
             {navigationItems.map((item) => (
               <a
@@ -73,12 +90,13 @@ export function Header({ portfolio }: HeaderProps) {
           )}
 
           <button
+            ref={menuButtonRef}
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
-            aria-label="Toggle navigation"
-            className="inline-flex size-10 items-center justify-center rounded-full border border-[var(--border)] md:hidden"
+            aria-label={menuOpen ? "Close navigation" : "Open navigation"}
+            className="inline-flex size-10 items-center justify-center rounded-full border border-[var(--border)] lg:hidden"
           >
             {menuOpen ? (
               <X aria-hidden="true" size={20} strokeWidth={1.8} />
@@ -89,26 +107,25 @@ export function Header({ portfolio }: HeaderProps) {
         </div>
       </div>
 
-      {menuOpen && (
-        <nav
-          id="mobile-navigation"
-          aria-label="Mobile navigation"
-          className="border-t border-[var(--border)] px-5 py-4 md:hidden"
-        >
-          <div className="mx-auto flex max-w-7xl flex-col">
-            {navigationItems.map((item) => (
-              <a
-                key={`${item.label}-${item.target}`}
-                href={`#${item.target}`}
-                onClick={() => setMenuOpen(false)}
-                className="border-b border-[var(--border)] py-3 text-sm font-medium last:border-b-0"
-              >
-                {item.label}
-              </a>
-            ))}
-          </div>
-        </nav>
-      )}
+      <nav
+        id="mobile-navigation"
+        aria-label="Mobile navigation"
+        hidden={!menuOpen}
+        className="border-t border-[var(--border)] px-5 py-4 lg:hidden"
+      >
+        <div className="mx-auto flex max-w-7xl flex-col">
+          {navigationItems.map((item) => (
+            <a
+              key={`${item.label}-${item.target}`}
+              href={`#${item.target}`}
+              onClick={() => setMenuOpen(false)}
+              className="flex min-h-11 items-center border-b border-[var(--border)] py-3 text-sm font-medium last:border-b-0"
+            >
+              {item.label}
+            </a>
+          ))}
+        </div>
+      </nav>
     </header>
   );
 }

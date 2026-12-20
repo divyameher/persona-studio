@@ -42,7 +42,7 @@ export function HeroSection({
               {hero.eyebrow}
             </p>
           )}
-          <h1 className="text-5xl font-semibold leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
+          <h1 className="text-4xl font-semibold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
             {hero.headline}
           </h1>
           {hero.description && (

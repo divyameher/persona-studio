@@ -12,7 +12,7 @@ export function ActionLink({
   ...props
 }: ActionLinkProps) {
   const base =
-    "inline-flex min-h-11 items-center justify-center rounded-full px-5 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-4";
+    "inline-flex min-h-11 max-w-full items-center justify-center rounded-full px-5 text-center text-sm font-semibold transition";
   const variants = {
     primary:
       "bg-[var(--accent)] text-[var(--accent-foreground)] hover:opacity-90",

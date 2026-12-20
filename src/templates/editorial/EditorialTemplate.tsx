@@ -15,8 +15,11 @@ export function EditorialTemplate({ portfolio }: EditorialTemplateProps) {
 
   return (
     <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
       <Header portfolio={portfolio} />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <SectionRenderer portfolio={portfolio} />
       </main>
       <Footer portfolio={portfolio} />
