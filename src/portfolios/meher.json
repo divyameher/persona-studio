@@ -10,6 +10,7 @@
     "professionalTitle": "Software Engineering Leader",
     "location": "Bengaluru, India",
     "profileImage": "/portfolio-assets/meher/profile.png",
+    "profileImageAlt": "Portrait of Meher Divya Sunku",
     "email": "",
     "socialLinks": [
       {
@@ -399,6 +400,7 @@
       ],
       "featured": true,
       "featuredImage": "/portfolio-assets/meher/unified-mobile.png",
+      "featuredImageAlt": "Featured image for the Unified Mobile Application",
       "links": []
     },
     {
@@ -416,6 +418,7 @@
       ],
       "featured": true,
       "featuredImage": "/portfolio-assets/meher/ai-workflows.png",
+      "featuredImageAlt": "Featured image for AI-Enabled Engineering Workflows",
       "links": []
     },
     {
@@ -432,6 +435,7 @@
       ],
       "featured": true,
       "featuredImage": "/portfolio-assets/meher/mobile-cicd.png",
+      "featuredImageAlt": "Featured image for Mobile CI/CD Automation",
       "links": []
     }
   ],
@@ -443,6 +447,7 @@
       "role": "Technical Lead",
       "duration": "",
       "featuredImage": "/portfolio-assets/meher/unified-mobile-case-study.png",
+      "featuredImageAlt": "Featured image for Building a Unified Mobile Experience",
       "problem": "Separate mobile application experiences needed to be consolidated into a unified mobile application.",
       "context": "The initiative involved establishing a new application foundation and coordinating implementation across mobile, backend, platform, product and UX teams.",
       "approach": [
@@ -484,6 +489,7 @@
       "role": "AI Workflow Designer",
       "duration": "",
       "featuredImage": "/portfolio-assets/meher/ai-migration-case-study.png",
+      "featuredImageAlt": "Featured image for AI-Assisted Angular to React Native Migration",
       "problem": "Migrating existing application functionality required understanding established UI patterns, project conventions and design tokens.",
       "context": "The workflow was created to help the engineering team accelerate React Native migration while maintaining consistency with the target application.",
       "approach": [

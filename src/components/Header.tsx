@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, Moon, Sun, X } from "lucide-react";
+import { getRenderableSections } from "../app/portfolioSections";
 import type {
   Portfolio,
   PortfolioSectionId,
@@ -14,16 +15,15 @@ interface HeaderProps {
 export function Header({ portfolio }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
+  const renderableSections = getRenderableSections(portfolio);
   const enabledSectionIds = new Set<PortfolioSectionId>(
-    portfolio.sections
-      .filter((section) => section.enabled)
-      .map((section) => section.id),
+    renderableSections.map((section) => section.id),
   );
   const navigationItems = portfolio.presentation.navigation.items.filter(
     (item) =>
       isPortfolioSectionId(item.target) && enabledSectionIds.has(item.target),
   );
-  const brandTarget = portfolio.sections.find((section) => section.enabled)?.id;
+  const brandTarget = renderableSections[0]?.id;
 
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--background)_88%,transparent)] backdrop-blur-xl">

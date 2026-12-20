@@ -48,6 +48,7 @@ export interface PortfolioProfile {
   professionalTitle: string;
   location: string;
   profileImage?: string;
+  profileImageAlt?: string;
   email?: string;
   socialLinks: PortfolioLink[];
 }
@@ -141,6 +142,7 @@ export interface Project {
   technologies: string[];
   featured: boolean;
   featuredImage?: string;
+  featuredImageAlt?: string;
   links: Array<{ label: string; url: string }>;
 }
 
@@ -151,6 +153,7 @@ export interface CaseStudy {
   role: string;
   duration?: string;
   featuredImage?: string;
+  featuredImageAlt?: string;
   problem: string;
   context: string;
   approach: string[];
