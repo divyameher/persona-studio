@@ -103,7 +103,6 @@ export interface PortfolioPresentation {
     sectionTitle: string;
     heading: string;
     description: string;
-    ctaLabel: string;
   };
 }
 
@@ -183,7 +182,12 @@ export interface Certification {
 
 export interface ContactPresentation {
   availability?: string;
-  ctaLabel: string;
+  location?: string;
+  email?: string;
+  phone?: string;
+  linkedin?: string;
+  github?: string;
+  portfolio?: string;
 }
 
 export interface Portfolio {

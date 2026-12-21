@@ -11,18 +11,18 @@
     "location": "Bengaluru, India",
     "profileImage": "/portfolio-assets/meher/profile.png",
     "profileImageAlt": "Portrait of Meher Divya Sunku",
-    "email": "",
+    "email": "divyaramesh1594@gmail.com",
     "socialLinks": [
       {
         "id": "linkedin",
         "label": "LinkedIn",
-        "url": "",
+        "url": "https://linkedin.com/in/meher-divya-sunku-68791087",
         "icon": "linkedin"
       },
       {
         "id": "github",
         "label": "GitHub",
-        "url": "",
+        "url": "https://github.com/divyameher",
         "icon": "github"
       }
     ]
@@ -33,7 +33,7 @@
       "accent": "#8b5cf6"
     },
     "navigation": {
-      "brandLabel": "Meher",
+      "brandLabel": "Divya Meher",
       "items": [
         {
           "label": "About",
@@ -134,8 +134,7 @@
     "contact": {
       "sectionTitle": "Contact",
       "heading": "Have a problem worth solving?",
-      "description": "I'm open to conversations about engineering leadership, meaningful product challenges and collaboration.",
-      "ctaLabel": "Start a conversation"
+      "description": "I'm open to conversations about engineering leadership, meaningful product challenges and collaboration."
     }
   },
   "sections": [
@@ -194,8 +193,9 @@
         "Ionic",
         "Capacitor",
         ".NET",
-        "Java",
-        "REST APIs"
+        "REST APIs",
+        "C#",
+        "Java"
       ]
     },
     {
@@ -206,7 +206,6 @@
         "Application Architecture",
         "React Native",
         "Expo",
-        "Nx Monorepo",
         "Technical Design",
         "Application Modernization"
       ]
@@ -289,11 +288,12 @@
         "React Native",
         "Expo",
         "TypeScript",
-        "Nx",
         "GitHub Actions",
         "Claude Code",
         "Kiro",
-        "MCP"
+        "MCP",
+        "C#",
+        "Java"
       ]
     },
     {
@@ -321,7 +321,7 @@
     },
     {
       "id": "sunquest-software",
-      "company": "Sunquest Information Systems",
+      "company": "Clinisys (formerly Sunquest Information Systems)",
       "role": "Software Engineer",
       "employmentType": "Full-time",
       "startDate": "2017-04",
@@ -345,7 +345,7 @@
     },
     {
       "id": "sunquest-associate",
-      "company": "Sunquest Information Systems",
+      "company": "Clinisys (formerly Sunquest Information Systems)",
       "role": "Associate Software Engineer",
       "employmentType": "Full-time",
       "startDate": "2016-02",
@@ -365,7 +365,7 @@
     },
     {
       "id": "sunquest-intern",
-      "company": "Sunquest Information Systems",
+      "company": "Clinisys (formerly Sunquest Information Systems)",
       "role": "Software Engineering Intern",
       "employmentType": "Internship",
       "startDate": "2015-12",
@@ -395,7 +395,6 @@
         "React Native",
         "Expo",
         "TypeScript",
-        "Nx",
         "GitHub Actions"
       ],
       "featured": true,
@@ -459,7 +458,6 @@
       ],
       "technicalDecisions": [
         "React Native and Expo as the mobile application foundation.",
-        "Nx monorepo organization for shared and portfolio-specific application code.",
         "Reusable application structure and engineering conventions."
       ],
       "implementation": [
@@ -476,7 +474,6 @@
       "technologies": [
         "React Native",
         "Expo",
-        "Nx",
         "TypeScript",
         "GitHub Actions"
       ],
@@ -534,7 +531,11 @@
   ],
   "certifications": [],
   "contact": {
-    "availability": "",
-    "ctaLabel": "Start a conversation"
+    "location": "Bengaluru, India",
+    "email": "divyaramesh1594@gmail.com",
+    "phone": "+91-8096888779",
+    "linkedin": "https://linkedin.com/in/meher-divya-sunku-68791087",
+    "github": "https://github.com/divyameher",
+    "portfolio": "https://divyameher.github.io/persona-studio/"
   }
 }

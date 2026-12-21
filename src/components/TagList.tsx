@@ -11,7 +11,7 @@ export function TagList({ values, label }: TagListProps) {
   }
 
   return (
-    <ul aria-label={label} className="flex flex-wrap gap-2">
+    <ul aria-label={label} className="mt-5 flex flex-wrap gap-2">
       {nonEmptyValues.map((value, index) => (
         <li
           key={`${value}-${index}`}

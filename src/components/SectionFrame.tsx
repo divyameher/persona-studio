@@ -20,7 +20,7 @@ export function SectionFrame({
   return (
     <section
       id={id}
-      className="scroll-mt-24 border-t border-[var(--border)] px-5 py-16 sm:px-8 sm:py-24 lg:py-28"
+      className="scroll-mt-24 border-t border-[var(--border)] px-5 py-16 sm:px-8 sm:py-20"
     >
       <div className="mx-auto max-w-7xl">
         <SectionHeading

@@ -34,7 +34,10 @@ function hasSectionContent(
       return (
         portfolio.presentation.contact.description.trim().length > 0 ||
         Boolean(portfolio.profile.email?.trim()) ||
-        Boolean(portfolio.contact.availability?.trim())
+        Boolean(portfolio.contact.availability?.trim()) ||
+        Boolean(portfolio.contact.location?.trim()) ||
+        Boolean(portfolio.contact.phone?.trim()) ||
+        Boolean(portfolio.contact.linkedin?.trim())
       );
   }
 }
